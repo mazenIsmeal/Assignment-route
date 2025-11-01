@@ -1,0 +1,547 @@
+/* Global Styles */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+a, span {
+    display: inline-block;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+.title_choose {
+    width: 60%;
+    margin: auto;
+}
+
+.bg-color-card-one {
+    background-color: #EFF6FF;
+}
+.bg-color-card-two {
+    background-color: #ECFDF5;
+}
+.bg-color-card-there {
+    background-color: #FAF5FF;
+}
+
+.card {
+    width: calc(100% / 3);
+    float: left;
+    padding: 30px;
+}
+
+.card .inner {
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Global Styles */
+
+/* Style Section Hero */
+.hero {
+    background-color: #FBFCFD;
+    overflow: auto;
+    padding: 30px 0;
+    margin-bottom: 20px;
+}
+.text_section {
+    float: left;
+    width: 50%;
+    padding: 0 30px;
+}
+
+.text_section .head-title {
+    font-weight: bold;
+    font-size: 4rem;
+    line-height: 1.5;
+    padding: 15px 0;
+}
+
+.text_section p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #4A5565;
+}
+
+.img_hero {
+    float: right;
+    width: 50%;
+    padding: 3rem;
+}
+
+.img_hero img {
+    width: 80%;
+    border-radius: 15px;
+}
+
+.btn_main {
+    width: 250px;
+    background-color: #000;
+    color: #fff;
+    font-size: 1.2rem;
+    margin: 10px 0;
+    border-radius: 10px;
+    padding: 20px 15px;
+    border: none;
+}
+
+.text_section .btn_main:last-child {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #D1D5DC;
+    width: 200px;
+}
+/* End Hero style */
+
+/* Section Choose */
+.choose {
+    padding: 20px 0;
+}
+
+.choose .title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.choose .text-choose {
+    font-size: 1.25rem;
+    text-align: center;
+    line-height: 1.5;
+    color: #4A5565;
+}
+/* create icon */
+.choose .card .icon {
+    width: 50px;
+    height: 50px;
+    background-color: #155DFC;
+    border-radius: 8px;
+    margin: auto;
+    padding: 13px;
+}
+
+.choose .card .icon div {
+    width: 25px;
+    height: 25px;
+    background-color: #fff;
+    border-radius: 5px;
+    margin: auto;
+}
+
+.choose .card .icon-two {
+    width: 50px;
+    height: 50px;
+    background-color: #009966;
+    border-radius: 10%;
+    margin: auto;
+    padding: 13px;
+}
+
+.choose .card .icon-two div {
+    width: 25px;
+    height: 25px;
+    background-color: #fff;
+    border-radius: 50%;
+    margin: auto;
+}
+
+.choose .card .icon-there {
+    width: 50px;
+    height: 50px;
+    background-color: #9810FA;
+    border-radius: 8%;
+    margin: auto;
+    padding: 13px;
+}
+
+.choose .card .icon-there div {
+    width: 25px;
+    height: 25px;
+    background-color: #fff;
+    border-radius: 5px;
+    margin: auto;
+}
+/* create icon */
+
+.choose .card {
+    margin-top: 20px;
+    float: left;
+    text-align: center;
+}
+
+
+
+.choose .card h3 {
+    font-size: 1.5rem;
+    padding: 10px 0;
+    font-weight: bold;
+    color:#4A5565;
+}
+
+.choose .card p {
+    color:#4A5565;
+    font-size: 1rem;
+    line-height: 1.2;
+}
+
+
+/* info style */
+.info {
+    padding: 20px 0;
+}
+
+.info .section_img {
+    width: 50%;
+    float: left;
+    padding: 0 15px;
+}
+
+.info .section_img img {
+    border-radius: 15px;
+}
+
+.info .section_info {
+    width: 50%;
+    float: right;
+    padding: 0 30px;
+}
+
+.info .section_info .title-info {
+    font-size: 2rem;
+    line-height: 1.5;
+    padding: 5px 0;
+    font-weight: bold;
+}
+
+.info .section_info dl {
+    margin: 20px 0;
+    border-left: 3px solid #000;
+}
+
+.info .section_info dl dt {
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding-left: 10px;
+    line-height: 1.5;
+}
+
+.info .section_info dl dd {
+    font-size: 1.1rem;
+    padding-left: 10px;
+    line-height: 1.5;
+    color: #4A5565
+}
+/* End info style */
+
+/* testimonials */
+.testimonials {
+    background-color: #F9FAFB;
+    padding: 20px 0;
+}
+
+.testimonials h2 {
+    font-size: 2rem;
+    line-height: 1.5;
+    padding: 5px 0;
+    font-weight: bold;
+    text-align: center;
+}
+
+.testimonials p {
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #4A5565
+}
+
+.testimonials .card .inner {
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.testimonials .card .inner .user div h3 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #4A5565;
+    padding: 5px;
+}
+
+.testimonials .card .inner .user div span {
+    font-size: 1.1rem;
+    color: #4A5565;
+    padding: 5px;
+}
+
+.testimonials .card .inner .user {
+    float: left;
+    padding: 10px;
+}
+
+.testimonials .card .inner .user div {
+    float: right;
+}
+
+.testimonials .card .inner .user img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.testimonials .card .inner p {
+    color: #4A5565;
+    font-size: 1rem;
+}
+/* End testimonials style */
+
+/* Members style */
+.members {
+    padding: 40px;
+    background-color: #F1F5F9;
+    border-radius: 10px;
+}
+
+.members .active {
+    width: 24%;
+    display: inline-block;
+    text-align: center;
+}
+
+.members .active span {
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.members .active h4 {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #4A5565;
+}
+/* End members style */
+
+/* contact */
+.contact {
+    padding: 20px 0;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    line-height: 1.5;
+    padding: 5px 0;
+    font-weight: bold;
+    text-align: center;
+}
+
+.contact p {
+    text-align: center;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: #4A5565;
+    padding-bottom: 20px;
+}
+
+.contact form {
+    background-color: #F9FAFB;
+    padding: 20px;
+}
+
+.contact form .form-group .fname {
+    float: left;
+    width: 50%;
+}
+
+.contact form .form-group .lname {
+    float: right;
+    width: 50%;
+}
+
+.contact form .form-group .fname {
+    padding-right: 15px;
+}
+
+label  {
+    font-size: 1.2rem;
+    color: #4A5565;
+    line-height: 1.5;
+}
+
+.contact .container_form {
+    width: 70%;
+    margin: auto;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 20px;
+    display: block;
+    border: 1px solid #D1D5DC;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.contact form .btn_main {
+    width: 100%;
+}
+
+.contact form p {
+    font-size: 1rem;
+    padding: 10px 0;
+}
+/* End Contact style */
+
+/* footer */
+.footer {
+    background-color: #101828;
+    padding: 20px;
+}
+
+.footer .up {
+    border-bottom: 1px solid #bcc5d5;
+}
+
+.footer .one {
+    width: calc(100% / 3);
+    float: left;
+}
+
+.footer .one .inner {
+    padding: 30px;
+}
+
+.inner h3 {
+    font-size: 1.5rem;
+    line-height: 2;
+    font-weight: bold;
+    color: #fff;
+}
+
+.inner p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #bcc5d5;
+}
+
+.inner .social {
+    padding: 10px ;
+    text-decoration: none;
+    color: #bcc5d5;
+}
+
+.inner .list li {
+    padding: 10px 0;
+    list-style: none;
+}
+
+.inner .list li a {
+    text-decoration: none;
+    color: #bcc5d5;
+    font-size: 1rem;
+}
+
+.inner dl {
+    padding: 10px;
+    color: #bcc5d5;
+}
+
+.inner dl dt {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.end {
+    padding: 50px;
+}
+
+.end p {
+    float: left;
+    color: #bcc5d5;
+    font-size: 1.3;
+    line-height: 1.5;
+}
+
+.end a{
+    float: right;
+    text-decoration: none;
+    color: #bcc5d5;
+    padding: 0 8px;
+}
+
+/* End Footer Style */
+
+
+/* Medium */
+@media(max-width: 768px) {
+    /* Hero Section */
+    .text_section {
+        width: 100%;
+    }
+    .img_hero {
+        width: 100%;
+    }
+
+    /* card */
+    .card {
+        width: calc(100% / 2);
+    }
+
+    .info .section_img {
+        width: 100%;
+    }
+    .info .section_info {
+        width: 100%;
+    }
+
+    .members .active {
+        width: 100%;
+        padding: 20px;
+    }
+    .footer .one {
+        width: 100%;
+    }
+
+    .end p {
+        float: none;
+    }
+    .end a {
+        float: none;
+    }
+}
+
+/* Small */
+@media(max-width: 576px) {
+    /* Hero Section */
+    .text_section {
+        width: 100%;
+    }
+    .text_section .head-title {
+        font-size: 2rem;
+    }
+    .img_hero {
+        width: 100%;
+    }
+
+    /* card */
+    .card {
+        width: 100%;
+    }
+}
