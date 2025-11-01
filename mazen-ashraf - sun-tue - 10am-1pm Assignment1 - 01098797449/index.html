@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+  </head>
+  <body>
+    <!-- section about me -->
+    <center>
+      <h1>Mazen ashraf Profile</h1>
+      <p>Professional Web Developer</p>
+    </center>
+    <!-- same information for me in table -->
+    <table>
+      <h2 style="color: #1010b3;">About Me</h2>
+      <tr>
+        <td>
+          <center>
+            <!-- Images -->
+            <img
+              src="./images/profile2.jpg"
+              width="100%"
+              alt="profile images"
+            />
+            <br />
+            <img
+              src="./images/facebook.png"
+              width="30px"
+              alt="icon social media"
+            />
+            <img
+              src="./images/instagram.png"
+              width="30px"
+              alt="icon social media"
+            />
+            <img
+              src="./images/linkedin.png"
+              width="30px"
+              alt="icon social media"
+            />
+            <img src="./images/github.png" width="30px" alt="icon github" />
+          </center>
+        </td>
+        <td>
+          <!-- skills information -->
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Repellendus harum maxime consequuntur similique, aliquam minus sint
+            consequatur saepe quas minima. Eum laudantium animi laboriosam
+            doloremque est. Doloremque repudiandae eligendi eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+            Repellendus repellat quas sit animi natus deleniti excepturi
+            explicabo! Quod dignissimos unde suscipit tenetur laudantium earum
+            pariatur.
+          </p>
+          <h2 style="background-color: #1010b3; color: #fff;">Skills</h2>
+          <ul>
+            <li>
+              <a href="#">Html</a>
+            </li>
+            <li>
+              <a href="#">Css</a>
+            </li>
+            <li>
+              <a href="#">JS</a>
+            </li>
+            <li>
+              <a href="#">React</a>
+            </li>
+            <li>
+              <a href="#">Angular</a>
+            </li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+    <!-- Section Experience -->
+    <h2 style="color:#1010b3">Experience Timeline</h2>
+    <caption>
+      <center>Professional Experience Overview</center>
+    </caption>
+
+    <!-- table information Experience -->
+    <table border="1" width="100%" cellspacing="0" cellpadding="5">
+      <thead style="background-color: #1010b3; color: #fff">
+        <th>Company</th>
+        <th>Logo</th>
+        <th>Role</th>
+        <th>Key Achievements</th>
+        <th>Dates</th>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">TechCorp Solutions</td>
+          <td rowspan="2">
+            <img src="./images/app-store.png" width="40%" alt="" />
+          </td>
+          <td>senior full stack Developer</td>
+          <td>
+            <ul>
+              <li>one</li>
+              <li>one</li>
+              <li>one</li>
+            </ul>
+          </td>
+          <td>Jan 2023 - Present</td>
+        </tr>
+        <tr>
+          <td>full stack Developer</td>
+          <td>
+            <ul>
+              <li>one</li>
+              <li>one</li>
+              <li>one</li>
+            </ul>
+          </td>
+          <td>2021 - 2023</td>
+        </tr>
+        <tr>
+          <td>Digital Agency Pro</td>
+          <td>
+            <img src="./images/photoshop.png" width="40%" alt="" />
+          </td>
+          <td>Frontend Developer</td>
+          <td>
+            <ul>
+              <li>one</li>
+              <li>one</li>
+              <li>one</li>
+            </ul>
+          </td>
+          <td>2019 - 2020</td>
+        </tr>
+        <tr>
+          <td>Web Design Studio</td>
+          <td>
+            <img src="./images/spotify.png" width="40%" alt="" />
+          </td>
+          <td>Junior Web Developer</td>
+          <td>
+            <ul>
+              <li>one</li>
+              <li>one</li>
+              <li>one</li>
+            </ul>
+          </td>
+          <td>2019 - 2020</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total Experience: 5+ years in web developer</td>
+        </tr>
+      </tfoot>
+    </table>
+    <!-- Section Content Me -->
+    <h2 style="color:#1010b3">Content Me</h2>
+    <p>
+      Feel free to reach our to me using form below. i`d love to hear from you
+    </p>
+
+    <!-- input Personal information  -->
+    <fieldset>
+      <legend>Personal information</legend>
+      <form>
+        <table width="100%">
+          <tr>
+            <td>
+                <label for="fname">First Name: * </label>
+            </td>
+            <td>
+                <input type="text" name="fname" required maxlength="15" minlength="5" id="fname">
+            </td>
+            <td>
+                <label for="lname">Last Name: * </label>
+            </td>
+            <td>
+                <input type="text" name="lname" required maxlength="15" minlength="5" id="lname">
+            </td>
+          </tr>
+          <tr>
+            <td>
+                <label for="email">Email: * </label>
+            </td>
+            <td>
+                <input type="email" name="email" id="email" required>
+            </td>
+            <td>
+                <label for="phone">Phone Number: * </label>
+            </td>
+            <td>
+                <input type="tel" name="phone" id="phone" required>
+            </td>
+          </tr>
+          <tr>
+            <td>
+                <label for="date">Preferred Meeting Date: </label>
+            </td>
+            <td>
+                <input type="date" name="date" id="date">
+            </td>
+            <td>
+                <label for="time">Beat Time to contact: </label>
+            </td>
+            <td>
+                <input type="time" name="time" id="time">
+            </td>
+          </tr>
+        </table>
+      </form>
+    </fieldset>
+
+    <fieldset>
+        <legend>Project Details</legend>
+        <form>
+            <table width="100%">
+                <tr>
+                    <td>
+                        <label for="projectType">Project Type: *</label>
+                        <input type="text" name="projectType" id="projectType">
+                    </td>
+                    <td>
+                        <label for="description">Project Description: *</label>
+                        <textarea name="description" id="description"></textarea>
+                    </td>
+                </tr>
+                <br>
+                <tr>
+                    <!-- Select radio Budget -->
+                    <td>
+                        <label>Budget Range: </label>
+                        <br>
+                        <input type="radio" name="under" id="under">
+                        <label for="under">Under $5000</label>
+                        <br>
+                        <input type="radio" name="under" id="between5to10">
+                        <label for="between5to10">$5000 - $10000</label>
+                        <br>
+                        <input type="radio" name="under" id="between10to25">
+                        <label for="between10to25">$10000 - $25000</label>
+                        <br>
+                        <input type="radio" name="under" id="over">
+                        <label for="over">Over $25000</label>
+                    </td>
+                    <!-- select track -->
+                    <td>
+                        <label>Services Required (Check all that apply): </label>
+                        <br>
+                        <input type="checkbox" name="track" id="ui">
+                        <label for="ui">UI/UX Design</label>
+                        <br>
+                        <input type="checkbox" name="track" id="fornt">
+                        <label for="fornt">Frontend Developer</label>
+                        <br>
+                        <input type="checkbox" name="track" id="back">
+                        <label for="back">Backend Developer</label>
+                        <br>
+                        <input type="checkbox" name="track" id="hostin">
+                        <label for="hostin">Hosting & Deployment</label>
+                        <br>
+                        <input type="checkbox" name="track" id="support">
+                        <label for="support">Maintenance & Support</label>
+                    </td>
+                </tr>
+                <!-- Select -->
+                <tr>
+                        <td>
+                            <label for="select">
+                                How did you hear about me?
+                            </label>
+                            <select name="select" id="select">
+                                <option selected disabled hidden>-- Select Source</option>
+                                <option value="one">one</option>
+                                <option value="two">two</option>
+                                <option value="three">three</option>
+                                <option value="four">Four</option>
+                            </select>
+                        </td>
+                </tr>
+            </table>
+        </form>
+    </fieldset>
+    <br>
+    <button style="background-color: #1010b3; color: #fff;">Send Message</button>
+    <button style="background-color: red; color: #fff;">Clear Form</button>
+
+  </body>
+</html>
